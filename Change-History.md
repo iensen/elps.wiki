@@ -1,0 +1,6 @@
+### Version 1.03
+Fix bug in Conversion from ELPS To ASP algorithm (replace Kl with -not Kl,l)
+***
+### Version 1.03
+Fix bug in world-view validation of K literals.
+***
