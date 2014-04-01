@@ -1,3 +1,5 @@
+### Version 1.04
+Change output format.
 ### Version 1.03
 Fix bug in Conversion from ELPS To ASP algorithm (replace Kl with not -k_l',l')
 ***
