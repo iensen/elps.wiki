@@ -1,3 +1,5 @@
+### Version 1.05
+Fix errors in translation of not M-l and K-l.
 ### Version 1.04
 Change output format.
 ### Version 1.03
