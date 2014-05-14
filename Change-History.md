@@ -1,4 +1,6 @@
 ### Version 1.05
+Add an option -o which allows to generate translated files without running an ASP solver. 
+### Version 1.05
 Fix errors in translation of not M-l and K-l.
 ### Version 1.04
 Change output format.
