@@ -1,3 +1,5 @@
+### Version 1.07
+Add unicode characters support in comments
 ### Version 1.06
 Add an option -o which allows to generate translated files without running an ASP solver. 
 ### Version 1.05
