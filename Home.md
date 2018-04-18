@@ -10,4 +10,4 @@ Follow the links to get more information:
 
 
 
-Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
+Please email all bugs, comments and suggestions to evgenii.balai[at]gmail.com
